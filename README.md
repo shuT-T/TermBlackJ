@@ -52,6 +52,9 @@ Take another card? (Y/N):
 TermBlackJ/
 ├── .gitignore
 ├── README.md
+├── assets/
+│   ├── app.rc            # Windows resource script: application icon
+│   └── icon.ico          # Application icon (16-256 px)
 ├── include/
 │   └── core/
 │       ├── Card.hpp      # Card representation, suits, ranks, and ASCII art
