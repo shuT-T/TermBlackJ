@@ -53,7 +53,6 @@ TermBlackJ/
 ├── .gitignore
 ├── README.md
 ├── assets/
-│   ├── app.rc            # Windows resource script: application icon
 │   └── icon.ico          # Application icon (16-256 px)
 ├── include/
 │   └── core/
