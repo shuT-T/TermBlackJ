@@ -1,4 +1,4 @@
-# CounterFool (Console Blackjack)
+# TermBlackJ (Console Blackjack)
 
 **Developed by:** [shuT-T](https://github.com/shuT-T)
 
