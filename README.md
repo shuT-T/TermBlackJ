@@ -1,6 +1,6 @@
 # CounterFool (Console Blackjack)
 
-**Developed by:** [shuT-T](https://github.com)
+**Developed by:** [shuT-T](https://github.com/shuT-T)
 
 A lightweight, object-oriented console **Blackjack** game written in modern C++ featuring side-by-side ASCII card rendering, real-time dealing animations, and classic casino rules.
 
@@ -20,6 +20,7 @@ A lightweight, object-oriented console **Blackjack** game written in modern C++ 
 |  10♠|  |/////|
 +-----+  +-----+
 Dealer score: 10
+
 ------------------------------------
 
 Your score: 20
@@ -70,8 +71,9 @@ termblackJ/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd CounterFool
+   mkdir TermBlackJ
+   cd TermBlackJ
+   git clone https://github.com/shuT-T/TermBlackJ
    ```
 
 2. **Compile the project:**
