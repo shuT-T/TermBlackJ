@@ -1,0 +1,9 @@
+/test/
+.vscode/
+.env
+/build/
+/bin/
+*.exe
+*.o
+*.obj
+*.rc
