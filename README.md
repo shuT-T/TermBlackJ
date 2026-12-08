@@ -14,7 +14,6 @@ A lightweight, object-oriented console **Blackjack** game written in modern C++ 
 ====================================
 
 +-----+  +-----+
-
 |10♠  |  |/////|
 |     |  |/////|
 |  10♠|  |/////|
@@ -25,7 +24,6 @@ Dealer score: 10
 
 Your score: 20
 +-----+  +-----+
-
 |A♥   |  |9♦   |
 |     |  |     |
 |   A♥|  |   9♦|
@@ -49,7 +47,7 @@ Take another card? (Y/N):
 ## Project Structure
 
 ```text
-termblackJ/
+TermBlackJ/
 ├── .gitignore
 ├── README.md
 ├── include/
@@ -70,26 +68,22 @@ termblackJ/
 ## Build & Run (Windows / MinGW)
 
 1. **Clone the repository:**
-   ```bash
-   mkdir TermBlackJ
-   cd TermBlackJ
-   git clone https://github.com/shuT-T/TermBlackJ
-   ```
+
+    ```bash
+    git clone https://github.com/shuT-T/TermBlackJ
+    cd TermBlackJ
+    ```
 
 2. **Compile the project:**
-   ```bash
-   g++ -std=c++20 -Wall -Wextra -Iinclude src/main.cpp src/core/*.cpp -o blackjack.exe
-   ```
+
+    ```bash
+    g++ -std=c++20 -Wall -Wextra -Iinclude src/main.cpp src/core/*.cpp -o blackjack.exe
+    ```
 
 3. **Run the game:**
-   ```bash
-   ./blackjack.exe
-   ```
+
+    ```bash
+    ./blackjack.exe
+    ```
 
 ---
-
-## Planned Improvements (v2.0)
-
-* [ ] Betting system and player balance tracking
-* [ ] **Double Down** action and **Natural Blackjack** (3:2 payout)
-* [ ] Refactoring the game loop into a dedicated `Game` class
