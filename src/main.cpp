@@ -3,13 +3,20 @@
 #include <chrono>
 #include <limits>
 #include <cstdlib>
+
+#ifdef _WIN32
 #include <windows.h>
+#endif
 
 #include "core/Deck.hpp"
 #include "core/Hand.hpp"
 
 void clearScreen() {
+#ifdef _WIN32
     system("cls");
+#else
+    system("clear");
+#endif
 }
 
 void pauseMs(int ms) {
@@ -37,8 +44,10 @@ void printTable(const Hand& dealer, const Hand& player) {
 }
 
 int main() {
+#ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
+#endif
 
     // Default flag for start
     char playAgain = 'y';
